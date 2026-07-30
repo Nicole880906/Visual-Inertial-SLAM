@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Synthetic datasets (large; regenerate with generate_synthetic_data.py)
+data_syn/**/*.npy
+data_syn/**/*_ground_truth.png
+
+# OS
+.DS_Store
